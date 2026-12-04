@@ -1538,3 +1538,216 @@ button:hover {
     color: #bd843b;
     letter-spacing: 7px;
 }
+
+
+/* ===== RESPONSIVE KHUSUS HP ===== */
+@media screen and (max-width: 600px) {
+
+    body {
+        overflow-x: hidden;
+        font-size: 14px;
+    }
+
+    .halaman-pembuka {
+        padding: 15px;
+    }
+
+    .konten {
+        padding: 30px 18px;
+        border-radius: 22px;
+    }
+
+    .ikon {
+        width: 85px;
+        height: 85px;
+        font-size: 50px;
+        margin-bottom: 15px;
+    }
+
+    .halaman-pembuka .konten h1 {
+        font-size: 26px;
+    }
+
+    .konten p {
+        font-size: 14px;
+    }
+
+    .menu-utama,
+    .halaman-materi,
+    #kuis {
+        padding: 22px 14px;
+    }
+
+    .dashboard-header {
+        padding: 18px 14px;
+        gap: 8px;
+    }
+
+    .dashboard-header h1 {
+        font-size: 23px;
+    }
+
+    .dashboard-header p:not(.sapaan) {
+        font-size: 14px;
+    }
+
+    .sapaan {
+        font-size: 12px;
+    }
+
+    .ikon-dashboard {
+        width: 65px;
+        height: 65px;
+        font-size: 35px;
+    }
+
+    .banner-budaya {
+        min-height: 140px;
+        padding: 20px;
+    }
+
+    .banner-budaya h2 {
+        font-size: 20px;
+    }
+
+    .banner-budaya p {
+        font-size: 13px;
+    }
+
+    .daftar-menu {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .kartu-dashboard {
+        min-height: 145px;
+        padding: 15px 8px;
+        gap: 8px;
+    }
+
+    .kartu-dashboard span {
+        width: 55px;
+        height: 55px;
+        font-size: 30px;
+    }
+
+    .kartu-dashboard strong {
+        font-size: 12px;
+        text-align: center;
+    }
+
+    .kartu-dashboard small {
+        font-size: 11px;
+        text-align: center;
+    }
+
+    .daftar-kartu-materi {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        padding: 0;
+    }
+
+    .kartu-pilihan-materi {
+        padding: 10px;
+    }
+
+    .kartu-pilihan-materi img {
+        height: 115px;
+    }
+
+    .kartu-pilihan-materi h2 {
+        font-size: 14px;
+        margin: 10px 5px;
+    }
+
+    .kartu-pilihan-materi p {
+        font-size: 12px;
+        padding: 0 5px;
+    }
+
+    #pakaian > h1,
+    #rumah > h1,
+    #tarian > h1,
+    #makanan > h1,
+    #alatmusik > h1,
+    #kuis h1 {
+        max-width: 100%;
+        padding: 15px 10px;
+        font-size: 19px;
+        letter-spacing: 0;
+    }
+
+    #pakaian > h1::before,
+    #rumah > h1::before,
+    #tarian > h1::before,
+    #makanan > h1::before,
+    #alatmusik > h1::before,
+    #pakaian > h1::after,
+    #rumah > h1::after,
+    #tarian > h1::after,
+    #makanan > h1::after,
+    #alatmusik > h1::after {
+        margin: 0 4px;
+        font-size: 13px;
+    }
+
+    .halaman-materi .kartu-materi,
+    #kuis .kartu-materi {
+        padding: 17px 13px;
+        margin: 16px auto;
+    }
+
+    .halaman-materi .kartu-materi h2 {
+        font-size: 19px;
+    }
+
+    .halaman-materi .kartu-materi p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .halaman-materi .kartu-materi img {
+        max-width: 100%;
+        height: 160px;
+        object-fit: contain;
+    }
+
+    #kuis .kartu-materi h3 {
+        font-size: 15px;
+    }
+
+    #kuis .kartu-materi button {
+        font-size: 13px;
+        padding: 11px;
+    }
+
+    .kutipan-budaya,
+    .fakta-budaya {
+        padding: 18px 14px;
+        margin: 18px auto;
+    }
+
+    .kutipan-budaya h2,
+    .fakta-budaya h2 {
+        font-size: 19px;
+    }
+
+    .kutipan-budaya p,
+    .fakta-budaya p {
+        font-size: 13px;
+    }
+
+    .tombol-kembali {
+        width: auto;
+        padding: 12px 22px;
+        font-size: 13px;
+    }
+
+    #tombolMusik {
+        top: 8px;
+        right: 8px;
+        padding: 8px 11px;
+        font-size: 12px;
+    }
+}
