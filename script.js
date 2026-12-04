@@ -15,13 +15,19 @@ function suaraSalah() {
     suara.currentTime = 0;
     suara.play();
 }
+
 function mulaiBelajar() {
     document.getElementById("beranda").style.display = "none";
     document.getElementById("menu").style.display = "block";
 
     let musik = document.getElementById("musikBeranda");
+
     musik.volume = 0.4;
-    musik.play();
+    musik.loop = true;
+
+    musik.play().catch(function(error) {
+        console.log("Musik belum bisa diputar:", error);
+    });
 }
 
 function kembaliBeranda() {
