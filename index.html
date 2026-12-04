@@ -1,0 +1,510 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Pembelajaran Budaya Aceh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<button id="tombolMusik" onclick="toggleMusik()">
+    ♫ MATIKAN MUSIK
+</button>
+    <div class="halaman-pembuka" id="beranda">
+    <div class="konten">
+        <div class="ornamen-aceh">✦ ❖ ✦ ❖ ✦</div>
+        <div class="ikon">🏛️</div>
+
+        <p class="nama-sekolah">🏫 SD NEGERI 3</p>
+
+        <h1>AYO MENGENAL<br>BUDAYA ACEH</h1>
+        <p>Media Pembelajaran Interaktif untuk Siswa Sekolah Dasar</p>
+        <button onclick="mulaiBelajar()">MULAI BELAJAR</button>
+        <p class="keterangan">Belajar Budaya Aceh Jadi Menyenangkan!</p>
+        <div class="ornamen-aceh">✦ ❖ ✦ ❖ ✦</div>
+    </div>
+</div>
+
+    
+<div class="menu-utama" id="menu">
+
+    <div class="dashboard-header">
+        <div>
+            <p class="sapaan">ASSALAMUALAIKUM! 👋</p>
+            <h1>SELAMAT DATANG!</h1>
+            <p>Mari Mengenal Keanekaragaman Budaya Aceh</p>
+        </div>
+        <div class="ikon-dashboard">🏛️</div>
+    </div>
+
+    <div class="banner-budaya">
+        <h2>Jelajahi Pesona Budaya Aceh</h2>
+        <p>Kenali adat istiadat, rumah adat, pakaian tradisional,
+        tarian, dan kekayaan budaya Tanah Rencong.</p>
+    </div>
+
+    <h2 class="judul-dashboard">📖 Menu Pembelajaran</h2>
+
+    <div class="daftar-menu">
+
+        <button onclick="bukaMateri()" class="kartu-dashboard">
+            <span>📚</span>
+            <strong>MATERI BUDAYA ACEH</strong>
+            <small>Pelajari keunikan budaya Aceh</small>
+        </button>
+
+        <button onclick="bukaKuis()" class="kartu-dashboard">
+            <span>✏️</span>
+            <strong>KUIS INTERAKTIF</strong>
+            <small>Uji pengetahuanmu di sini</small>
+        </button>
+
+    </div>
+<div class="kutipan-budaya">
+    <span>🌺</span>
+    <h2>Pesan Budaya Aceh</h2>
+    <p>"Peumulia Jamee, budaya yang indah harus terus dijaga dan dilestarikan."</p>
+    <small>— Warisan Budaya Aceh —</small>
+</div>
+    <div class="fakta-budaya">
+        <h2>🌺 Tahukah Kamu?</h2>
+        <p>Rumoh Aceh merupakan rumah tradisional berbentuk
+        panggung yang memiliki nilai filosofi dan budaya
+        dalam kehidupan masyarakat Aceh.</p>
+    </div>
+
+    <div class="dashboard-footer">
+        <p>❤️ Cintai Budaya, Lestarikan Warisan Aceh</p>
+        <button onclick="kembaliBeranda()">🏠 KEMBALI KE BERANDA</button>
+    </div>
+
+</div>
+
+
+
+<div class="halaman-materi" id="materi">
+
+    <h1>📚 JELAJAHI BUDAYA ACEH</h1>
+    <p>Yuk, pilih materi yang ingin kamu pelajari!</p>
+
+    <div class="daftar-kartu-materi">
+
+        <div class="kartu-materi kartu-pilihan-materi" onclick="bukaPakaian()">
+            <img src="pakaian_adat_aceh.jpg" alt="Pakaian Adat Aceh">
+            <h2>👘 Pakaian Adat Aceh</h2>
+            <p>Kenali pakaian tradisional khas masyarakat Aceh.</p>
+            <b>Pelajari Lebih Lanjut →</b>
+        </div>
+
+        <div class="kartu-materi kartu-pilihan-materi" onclick="bukaRumah()">
+            <img src="rumah_adat_aceh.png" alt="Rumoh Aceh">
+            <h2>🏠 Rumah Adat Aceh</h2>
+            <p>Kenali keunikan rumah tradisional Rumoh Aceh.</p>
+            <b>Pelajari Lebih Lanjut →</b>
+        </div>
+
+        <div class="kartu-materi kartu-pilihan-materi" onclick="bukaTarian()">
+            <img src="tari_saman.jpg" alt="Tari Saman">
+            <h2>💃 Tarian Tradisional</h2>
+            <p>Kenali berbagai tarian tradisional khas Aceh.</p>
+            <b>Pelajari Lebih Lanjut →</b>
+        </div>
+
+        <div class="kartu-materi kartu-pilihan-materi" onclick="bukaMakanan()">
+            <img src="mie_aceh.jpg" alt="Mie Aceh">
+            <h2>🍲 Makanan Khas Aceh</h2>
+            <p>Kenali berbagai makanan tradisional Aceh.</p>
+            <b>Pelajari Lebih Lanjut →</b>
+        </div>
+
+        <div class="kartu-materi kartu-pilihan-materi" onclick="bukaAlatMusik()">
+            <img src="arbab.jpg" alt="Alat Musik Aceh">
+            <h2>🥁 Alat Musik Tradisional</h2>
+            <p>Kenali alat musik tradisional masyarakat Aceh.</p>
+            <b>Pelajari Lebih Lanjut →</b>
+        </div>
+
+    </div>
+
+    <button onclick="kembaliMenu()">KEMBALI KE MENU</button>
+
+</div>
+<div class="halaman-materi" id="pakaian">
+    <h1>PAKAIAN ADAT ACEH</h1>
+
+    <div class="kartu-materi animasi-muncul">
+     <img src="pakaian_adat_aceh.jpg"
+     alt="Pakaian Adat Aceh"
+     class="gambar-pakaian">
+
+        <h2 class="teks-animasi">Mengenal Pakaian Adat Aceh</h2>
+        <p class="teks-animasi">
+    Pakaian adat Aceh merupakan pakaian tradisional yang memiliki ciri khas
+    dan digunakan dalam kegiatan adat maupun acara tertentu.
+</p>
+
+<p>
+    Setiap pakaian adat memiliki ciri khas tersendiri
+    yang menjadi bagian dari budaya masyarakat Aceh.
+</p>
+
+        <p>
+            Pakaian adat Aceh merupakan pakaian tradisional yang memiliki ciri khas
+            dan digunakan dalam kegiatan adat maupun acara tertentu.
+        </p>
+        
+    </div>
+
+    <button onclick="kembaliDariRumah()">KEMBALI KE MATERI</button>
+    <button onclick="bukaRumah()">
+    MATERI BERIKUTNYA: RUMAH ADAT →
+</button>
+</div>
+<div class="halaman-materi" id="rumah">
+    <h1>RUMAH ADAT ACEH</h1>
+
+    <div class="kartu-materi animasi-muncul">
+        <img src="rumah_adat_aceh.png"
+     alt="Rumoh Aceh"
+     class="gambar-rumah">
+
+        
+<h2>Mengenal Rumoh Aceh</h2>
+
+<p>
+    Rumoh Aceh merupakan rumah tradisional masyarakat Aceh
+    yang dikenal dengan bentuk bangunan khas.
+</p>
+
+<p>
+    Rumoh Aceh berbentuk rumah panggung yang memiliki
+    tiang-tiang penyangga tinggi. Rumah ini biasanya
+    dibangun menggunakan bahan kayu.
+</p>
+
+<p>
+    Rumah adat ini memiliki beberapa bagian, seperti
+    ruang depan, ruang tengah, dan ruang belakang.
+    Setiap bagian memiliki fungsi masing-masing.
+</p>
+
+<p>
+    Bentuk rumah panggung juga membantu melindungi
+    penghuni dari binatang liar dan genangan air.
+    Rumoh Aceh menjadi salah satu warisan budaya
+    masyarakat Aceh yang harus dijaga.
+</p>
+</div>
+
+<button onclick="kembaliDariMateri()">← KEMBALI KE MATERI</button>
+
+<button onclick="bukaTarian()">
+    MATERI BERIKUTNYA: TARIAN TRADISIONAL →
+</button>
+</div>
+<div class="halaman-materi" id="tarian" style="display: none;">
+    <h1>TARIAN TRADISIONAL ACEH</h1>
+
+    <h2 class="teks-animasi">Mengenal Tarian Tradisional Aceh</h2>
+
+    <p>
+        Aceh memiliki berbagai tarian tradisional yang
+        mengandung nilai budaya dan keunikan tersendiri.
+        Yuk, kenali empat tarian tradisional Aceh!
+    </p>
+
+    <!-- TARI SAMAN -->
+    <div class="kartu-materi">
+        <h2>1. Tari Saman</h2>
+        <img src="tari_saman.jpg" alt="Kartun Tari Saman"
+     class="animasi-tarian"
+     style="width:250px; max-width:90%; border-radius:15px;">
+        <p>
+            Tari Saman berasal dari masyarakat Gayo.
+            Tarian ini terkenal dengan gerakan tepuk tangan,
+            tepuk dada, dan gerakan yang kompak.
+            <p>
+    Tari Saman biasanya dimainkan oleh beberapa penari yang
+    duduk berbaris. Para penari melakukan gerakan secara
+    serentak mengikuti irama lagu dan tepukan. Kekompakan
+    menjadi salah satu keunikan utama dari tarian ini.
+</p>
+        </p>
+
+        <h3>Video Tari Saman</h3>
+        <iframe width="100%" height="250"
+            src="https://www.youtube-nocookie.com/embed/q-8tMZKBgrA"
+            title="Video Tari Saman"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <!-- TARI SEUDATI -->
+    <div class="kartu-materi">
+        <h2>2. Tari Seudati</h2>
+        <img src="tari_seudati.jpg" alt="Kartun Tari Seudati"
+             style="width:250px; max-width:90%; border-radius:15px;">
+
+        <p>
+            Tari Seudati biasanya dibawakan oleh penari laki-laki
+            dengan gerakan energik dan hentakan yang kuat.
+            <p>
+    Tari Seudati biasanya dibawakan oleh delapan orang
+    penari laki-laki. Tarian ini diiringi oleh nyanyian
+    dan gerakan tubuh yang kompak tanpa menggunakan
+    alat musik. Gerakannya menggambarkan semangat dan
+    kekuatan masyarakat Aceh.
+</p>
+        </p>
+
+        <h3>Video Tari Seudati</h3>
+        <iframe width="100%" height="250"
+            src="https://www.youtube-nocookie.com/embed/5ZaEecLpJsA"
+            title="Video Tari Seudati"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <!-- TARI RAPA'I GELENG -->
+    <div class="kartu-materi">
+        <h2>3. Tari Rapa'i Geleng</h2>
+        <img src="tari_rapai_geleng.jpg" alt="Kartun Tari Rapa'i Geleng"
+             style="width:250px; max-width:90%; border-radius:15px;">
+
+        <p>
+            Tari Rapa'i Geleng berasal dari Aceh Barat Daya.
+            Tarian ini memiliki gerakan menggelengkan kepala
+            dan menggunakan alat musik rapa'i.
+            <p>
+    Tari Rapa'i Geleng dimainkan secara berkelompok dengan
+    gerakan yang kompak dan mengikuti irama tabuhan alat
+    musik rapa'i. Tarian ini menjadi salah satu kesenian
+    tradisional yang menggambarkan kekompakan dan kebersamaan
+    masyarakat Aceh.
+</p>
+        </p>
+
+        <h3>Video Tari Rapa'i Geleng</h3>
+        <iframe width="100%" height="250"
+            src="https://www.youtube-nocookie.com/embed/msUCLIzhhdI"
+            title="Video Tari Rapa'i Geleng"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <!-- TARI TAREK PUKAT -->
+    <div class="kartu-materi">
+        <h2>4. Tari Tarek Pukat</h2>
+        <img src="tari_tarek_pukat.jpg" alt="Kartun Tari Tarek Pukat"
+             style="width:250px; max-width:90%; border-radius:15px;">
+
+        <p>
+            Tari Tarek Pukat menggambarkan kegiatan nelayan
+            saat menarik jala untuk menangkap ikan.
+            Tarian ini mengandung nilai kerja sama dan gotong royong.
+            <p>
+    Dalam tarian ini, para penari menggunakan tali yang
+    dirangkai menyerupai jaring atau pukat. Gerakan mereka
+    dilakukan secara bersama-sama untuk menggambarkan
+    proses menarik jala saat menangkap ikan.
+</p>
+        </p>
+
+        <h3>Video Tari Tarek Pukat</h3>
+        <iframe width="100%" height="250"
+            src="https://www.youtube-nocookie.com/embed/u1W234d_-E4"
+            title="Video Tari Tarek Pukat"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <button onclick="kembaliDariTarian()">
+    KEMBALI KE MATERI
+</button>
+
+<button onclick="bukaMakanan()">
+    MATERI BERIKUTNYA: MAKANAN KHAS ACEH →
+</button>
+
+</div>
+
+<!-- HALAMAN MAKANAN KHAS ACEH -->
+<div class="halaman-materi" id="makanan" style="display:none;">
+
+    <h1>MAKANAN KHAS ACEH</h1>
+
+    <p>
+        Aceh memiliki berbagai makanan khas yang terkenal
+        dengan cita rasa rempah-rempah.
+    </p>
+
+    <div class="kartu-materi">
+        <h2>1. Mie Aceh</h2>
+        <img src="mie_aceh.jpg" alt="Mie Aceh"
+             class="animasi-tarian"
+             style="width:250px; max-width:90%; border-radius:15px;">
+        <p>
+            Mie Aceh merupakan makanan khas Aceh yang terbuat
+            dari mi tebal dengan bumbu rempah-rempah.
+        </p>
+    </div>
+
+    <div class="kartu-materi">
+        <h2>2. Kuah Pliek U</h2>
+        <img src="kuah_pliek_u.jpg" alt="Kuah Pliek U"
+             class="animasi-tarian"
+             style="width:250px; max-width:90%; border-radius:15px;">
+        <p>
+            Kuah Pliek U adalah makanan tradisional Aceh
+            yang terbuat dari berbagai jenis sayuran dan pliek u.
+        </p>
+    </div>
+
+    <div class="kartu-materi">
+        <h2>3. Ayam Tangkap</h2>
+        <img src="ayam_tangkap.jpg" alt="Ayam Tangkap"
+             class="animasi-tarian"
+             style="width:250px; max-width:90%; border-radius:15px;">
+        <p>
+            Ayam Tangkap merupakan makanan khas Aceh
+            berupa ayam goreng yang dimasak dengan daun kari
+            dan rempah-rempah.
+        </p>
+    </div>
+
+    <div class="kartu-materi">
+        <h2>4. Kuah Beulangong</h2>
+        <img src="kuah_beulangong.jpg" alt="Kuah Beulangong"
+             class="animasi-tarian"
+             style="width:250px; max-width:90%; border-radius:15px;">
+        <p>
+            Kuah Beulangong merupakan masakan khas Aceh
+            yang menggunakan daging dan rempah-rempah.
+        </p>
+    </div>
+
+    <div class="kartu-materi">
+        <h2>5. Timphan</h2>
+        <img src="timphan.jpg" alt="Timphan"
+             class="animasi-tarian"
+             style="width:250px; max-width:90%; border-radius:15px;">
+        <p>
+            Timphan adalah kue tradisional Aceh yang
+            dibungkus dengan daun pisang dan biasanya
+            berisi srikaya atau pisang.
+        </p>
+    </div>
+
+    <button onclick="kembaliDariMakanan()">
+    KEMBALI KE MATERI
+</button>
+
+<button onclick="bukaAlatMusik()">
+    MATERI BERIKUTNYA: ALAT MUSIK TRADISIONAL →
+</button>
+</div>
+<!-- HALAMAN ALAT MUSIK TRADISIONAL -->
+<div class="halaman-materi" id="alatmusik" style="display: none;">
+
+    <h1>ALAT MUSIK TRADISIONAL ACEH</h1>
+
+    <p>
+        Aceh memiliki berbagai alat musik tradisional yang digunakan
+        untuk mengiringi kesenian dan kegiatan adat.
+    </p>
+
+    <div class="kartu-materi">
+        <h2>Arbab</h2>
+        <img src="arbab.jpg" width="250">
+        <p>Arbab merupakan alat musik tradisional berdawai yang dimainkan dengan cara digesek.</p>
+    </div>
+
+    <div class="kartu-materi">
+        <h2>Geundrang</h2>
+        <img src="geundrang.jpg" width="250">
+        <p>Geundrang merupakan alat musik pukul berbentuk gendang yang digunakan untuk mengiringi musik dan tarian tradisional Aceh.</p>
+    </div>
+
+    <div class="kartu-materi">
+        <h2>Rapai</h2>
+        <img src="rapai.jpg" width="250">
+        <p>Rapai merupakan alat musik pukul berbentuk seperti rebana yang sering digunakan dalam pertunjukan kesenian Aceh.</p>
+    </div>
+
+    <div class="kartu-materi">
+        <h2>Serune Kalee</h2>
+        <img src="serune_kalee.jpg" width="250">
+        <p>Serune Kalee merupakan alat musik tiup tradisional Aceh yang menghasilkan bunyi melodi.</p>
+    </div>
+
+    <button onclick="kembaliDariAlatMusik()">
+        KEMBALI KE MATERI
+    </button>
+
+</div>
+<!-- HALAMAN KUIS -->
+<!-- HALAMAN KUIS -->
+<div id="kuis" style="display: none;">
+
+    <h1>KUIS BUDAYA ACEH</h1>
+    <p>Jawablah pertanyaan berikut dengan benar!</p>
+
+    <div class="kartu-materi">
+        <h3>1. Apa nama pakaian adat tradisional Aceh untuk laki-laki?</h3>
+        <button onclick="cekJawaban(this, true)">Linto Baro</button>
+        <button onclick="cekJawaban(this, false)">Ulee Balang</button>
+        <button onclick="cekJawaban(this, false)">Baju Bodo</button>
+    </div>
+
+    <div class="kartu-materi">
+        <h3>2. Apa nama rumah adat tradisional Aceh?</h3>
+        <button onclick="cekJawaban(this, false)">Rumah Gadang</button>
+        <button onclick="cekJawaban(this, true)">Rumoh Aceh</button>
+        <button onclick="cekJawaban(this, false)">Rumah Joglo</button>
+    </div>
+
+    <div class="kartu-materi">
+        <h3>3. Tari tradisional Aceh yang terkenal dengan gerakan duduk berbaris dan tepukan tangan adalah?</h3>
+        <button onclick="cekJawaban(this, true)">Tari Saman</button>
+        <button onclick="cekJawaban(this, false)">Tari Piring</button>
+        <button onclick="cekJawaban(this, false)">Tari Kecak</button>
+    </div>
+
+    <div class="kartu-materi">
+        <h3>4. Makanan khas Aceh yang menggunakan mi kuning dengan bumbu rempah adalah?</h3>
+        <button onclick="cekJawaban(this, false)">Rendang</button>
+        <button onclick="cekJawaban(this, false)">Pempek</button>
+        <button onclick="cekJawaban(this, true)">Mie Aceh</button>
+    </div>
+
+    <div class="kartu-materi">
+        <h3>5. Alat musik tradisional Aceh yang dimainkan dengan cara ditiup adalah?</h3>
+        <button onclick="cekJawaban(this, false)">Rapai</button>
+        <button onclick="cekJawaban(this, true)">Serune Kalee</button>
+        <button onclick="cekJawaban(this, false)">Geundrang</button>
+    </div>
+
+    <div id="hasilKuis"></div>
+
+<div class="pesan-semangat-kuis">
+    <div class="ikon-semangat">🏆</div>
+    <h3>Terus Semangat Belajar!</h3>
+    <p>Kenali budaya Aceh, cintai warisan leluhur, dan lestarikan budaya kita.</p>
+    <span>✦ ❖ ✦</span>
+</div>
+
+<button onclick="kembaliDariKuis()" class="tombol-kembali">
+    🏠 KEMBALI KE MENU
+</button>
+</div>
+<audio id="musikBeranda" loop>
+    <source src="audio/musik_beranda.mp3" type="audio/mpeg">
+</audio>
+<!-- SUARA TOMBOL DAN KUIS -->
+<audio id="suaraKlik" src="audio/klik.mp3"></audio>
+<audio id="suaraBenar" src="audio/benar.mp3"></audio>
+<audio id="suaraSalah" src="audio/salah.mp3"></audio>
+    <script src="script.js"></script>
+</body>
+</html>
